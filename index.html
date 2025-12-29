@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>قالب سایت شخصی Append</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+          rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <!-- Preload Vazir font for faster rendering -->
+    <link rel="preload" href="assets/fonts/Vazir-Regular-FD-WOL.woff2" as="font" type="font/woff2"
+          crossorigin="anonymous">
+</head>
+
+<body class="index-page">
+<!-- Header Section Start -->
+<header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+        <!-- Navigation Menu (Hamburger Right on Mobile) -->
+        <nav id="navmenu"
+             class="navmenu order-3 order-xl-1">
+            <ul>
+                <li><a href="index.html#hero" class="active">خانه</a></li>
+                <li><a href="index.html#about">درباره ما</a></li>
+                <li><a href="index.html#services">خدمات</a></li>
+                <li><a href="index.html#portfolio">نمونه کارها</a></li>
+                <li><a href="index.html#pricing">تعرفه ها</a></li>
+                <li><a href="index.html#team">تیم</a></li>
+                <li><a href="blog.html">وبلاگ</a></li>
+
+                <li class="dropdown">
+                    <a href="#">
+                        <span>لورم ایپسوم متن</span>
+                        <i class="bi bi-chevron-down toggle-dropdown"></i>
+                    </a>
+                    <ul>
+                        <li><a href="#">لورم یک</a></li>
+                        <li class="dropdown">
+                            <a href="#">
+                                <span>لورم ایپسوم متن</span>
+                                <i class="bi bi-chevron-down toggle-dropdown"></i>
+                            </a>
+                            <ul>
+                                <li><a href="#">لورم ایپسوم متن یک</a></li>
+                                <li><a href="#">لورم ایپسوم متن دو</a></li>
+                                <li><a href="#">لورم ایپسوم متن سه</a></li>
+                                <li><a href="#">لورم ایپسوم متن چهار</a></li>
+                                <li><a href="#">لورم ایپسوم متن پنج</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">لورم دو</a></li>
+                        <li><a href="#">لورم سه</a></li>
+                        <li><a href="#">لورم چهار</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="index.html#contact">تماس با ما</a></li>
+            </ul>
+
+            <!-- Hamburger icon -->
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+        <!-- Get Started Button (Center on Mobile) -->
+        <a class="btn-getstarted order-2 order-xl-2"
+           href="index.html#about">
+            شروع کنید
+        </a>
+
+        <!-- Logo (Left on Mobile) -->
+        <a href="index.html"
+           class="logo d-flex align-items-center order-1 order-xl-3">
+            <h1 class="sitename">Append</h1><span>.</span>
+        </a>
+
+    </div>
+</header>
+<!-- Header Section End -->
+
+<main class="main">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+        <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in">
+
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10">
+                    <h2 data-aos="fade-up" data-aos-delay="100">خوش اومدین به Append</h2>
+                    <p class="mt-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ
+                    </p>
+                </div>
+
+                <div class="col-lg-5" data-aos="fade-up" data-aos-delay="300">
+                    <form action="forms/newsletter.php" method="post" class="php-email-form">
+                        <div class="sign-up-form">
+                            <input type="submit" value="عضو شوید">
+                            <input type="email" name="email">
+                        </div>
+                        <div class="loading">در حال بارگذاری</div>
+                        <div class="error-message"></div>
+                        <div class="sent-message">درخواست اشتراک شما ارسال شد. متشکرم!</div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- /Hero Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section">
+        <div class="container" data-aos="fade-up">
+            <div class="row gy-4">
+
+                <!-- Client Item-1 -->
+                <div class="col-xl-2 col-md-3 col-6 client-logo">
+                    <img src="assets/img/clients/client-1.png" class="img-fluid" alt="">
+                </div>
+
+                <!-- Client Item-2 -->
+                <div class="col-xl-2 col-md-3 col-6 client-logo">
+                    <img src="assets/img/clients/client-2.png" class="img-fluid" alt="">
+                </div>
+
+                <!-- Client Item-3 -->
+                <div class="col-xl-2 col-md-3 col-6 client-logo">
+                    <img src="assets/img/clients/client-3.png" class="img-fluid" alt="">
+                </div>
+
+                <!-- Client Item-4 -->
+                <div class="col-xl-2 col-md-3 col-6 client-logo">
+                    <img src="assets/img/clients/client-4.png" class="img-fluid" alt="">
+                </div>
+
+                <!-- Client Item-5 -->
+                <div class="col-xl-2 col-md-3 col-6 client-logo">
+                    <img src="assets/img/clients/client-5.png" class="img-fluid" alt="">
+                </div>
+
+                <!-- Client Item-6 -->
+                <div class="col-xl-2 col-md-3 col-6 client-logo">
+                    <img src="assets/img/clients/client-6.png" class="img-fluid" alt="">
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- /Clients Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section light-background">
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+            <div class="row align-items-xl-center gy-5">
+
+                <div class="col-xl-5 content">
+                    <h3>درباره ما</h3>
+                    <h2 class="mt-4 mb-4">لورم ایپسوم متن ساختگی</h2>
+                    <p>
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                        چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی
+                        مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه
+                        درصد گذشته حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد.
+                    </p>
+                    <a href="#" class="read-more">
+                        <span>مطالعه بیشتر</span>
+                        <i class="bi bi-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="col-xl-7">
+                    <div class="row gy-4 icon-boxes">
+
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                            <div class="icon-box">
+                                <i class="bi bi-buildings"></i>
+                                <h3>لورم ایپسوم</h3>
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- End Icon Box -->
+
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                            <div class="icon-box">
+                                <i class="bi bi-clipboard-pulse"></i>
+                                <h3>لورم ایپسوم</h3>
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- End Icon Box -->
+
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+                            <div class="icon-box">
+                                <i class="bi bi-command"></i>
+                                <h3>لورم ایپسوم</h3>
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- End Icon Box -->
+
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+                            <div class="icon-box">
+                                <i class="bi bi-graph-up-arrow"></i>
+                                <h3>لورم ایپسوم</h3>
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- End Icon Box -->
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+    <!-- /About Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section dark-background">
+        <img src="assets/img/stats-bg.jpg" alt="" data-aos="fade-in">
+        <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
+            <div class="row gy-4">
+
+                <!-- Stats Item-1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="stats-item text-center w-100 h-100">
+                        <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1"
+                              class="purecounter">
+                        </span>
+                        <p class="text-center">مشتریان</p>
+                    </div>
+                </div>
+
+                <!-- Stats Item-2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="stats-item text-center w-100 h-100">
+                        <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1"
+                              class="purecounter">
+                        </span>
+                        <p class="text-center">پروژه ها</p>
+                    </div>
+                </div>
+
+                <!-- Stats Item-3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="stats-item text-center w-100 h-100">
+                        <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1"
+                              class="purecounter">
+                        </span>
+                        <p class="text-center">ساعت های پشتیبانی</p>
+                    </div>
+                </div>
+
+                <!-- Stats Item-4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="stats-item text-center w-100 h-100">
+                        <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1"
+                              class="purecounter">
+                        </span>
+                        <p class="text-center">کارکنان</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- /Stats Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>خدمات</h2>
+            <p class="text-center">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+            </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- service item-1 -->
+                <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-item d-flex">
+                        <div class="icon flex-shrink-0">
+                            <i class="bi bi-briefcase"></i>
+                        </div>
+                        <div>
+                            <h4 class="title">
+                                <a href="services-details.html" class="stretched-link me-3">
+                                    لورم ایپسوم
+                                </a>
+                            </h4>
+                            <p class="description me-3">
+                                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                                است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- service item-2 -->
+                <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-item d-flex">
+                        <div class="icon flex-shrink-0">
+                            <i class="bi bi-card-checklist"></i>
+                        </div>
+                        <div>
+                            <h4 class="title">
+                                <a href="services-details.html" class="stretched-link me-3">
+                                    لورم ایپسوم
+                                </a>
+                            </h4>
+                            <p class="description me-3">
+                                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                                است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- service item-3 -->
+                <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-item d-flex">
+                        <div class="icon flex-shrink-0">
+                            <i class="bi bi-bar-chart"></i>
+                        </div>
+                        <div>
+                            <h4 class="title">
+                                <a href="services-details.html" class="stretched-link me-3">
+                                    لورم ایپسوم
+                                </a>
+                            </h4>
+                            <p class="description me-3">
+                                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                                است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- service item-4 -->
+                <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-item d-flex">
+                        <div class="icon flex-shrink-0">
+                            <i class="bi bi-binoculars"></i>
+                        </div>
+                        <div>
+                            <h4 class="title">
+                                <a href="services-details.html" class="stretched-link me-3">
+                                    لورم ایپسوم
+                                </a>
+                            </h4>
+                            <p class="description me-3">
+                                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                                است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- service item-5 -->
+                <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-item d-flex">
+                        <div class="icon flex-shrink-0">
+                            <i class="bi bi-brightness-high"></i>
+                        </div>
+                        <div>
+                            <h4 class="title">
+                                <a href="services-details.html" class="stretched-link me-3">
+                                    لورم ایپسوم
+                                </a>
+                            </h4>
+                            <p class="description me-3">
+                                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                                است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- service item-6 -->
+                <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-item d-flex">
+                        <div class="icon flex-shrink-0">
+                            <i class="bi bi-calendar4-week"></i>
+                        </div>
+                        <div>
+                            <h4 class="title">
+                                <a href="services-details.html" class="stretched-link me-3">
+                                    لورم ایپسوم
+                                </a>
+                            </h4>
+                            <p class="description me-3">
+                                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                                است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- /Services Section -->
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>ویژگی ها</h2>
+            <p class="text-center">
+                لورم ایپسوم منتن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+            </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container">
+            <!-- Features Item-1 -->
+            <div class="row gy-4 align-items-center features-item">
+                <div class="col-lg-5 order-2 order-lg-1" data-aos="fade-up" data-aos-delay="200">
+                    <h3>لورم ایپسوم متن ساختگی با تولید سادگی</h3>
+                    <p>
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                        چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی
+                        مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه
+                        درصد گذشته حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد.
+                    </p>
+                    <a href="#" class="btn btn-get-started">شروع کنید</a>
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 d-flex align-items-center" data-aos="zoom-out"
+                     data-aos-delay="100">
+                    <div class="image-stack">
+                        <img src="assets/img/features-light-1.jpg" alt="" class="stack-front">
+                        <img src="assets/img/features-light-2.jpg" alt="" class="stack-back">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Item-2 -->
+            <div class="row gy-4 align-items-stretch justify-content-between features-item ">
+                <div class="col-lg-6 d-flex align-items-center features-img-bg" data-aos="zoom-out">
+                    <img src="assets/img/features-light-3.jpg" class="img-fluid" alt="">
+                </div>
+                <div class="col-lg-5 d-flex justify-content-center flex-column" data-aos="fade-up">
+                    <h3>لورم ایپسوم متن ساختگی با تولید سادگی</h3>
+                    <p>
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                        چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی
+                        مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه
+                        درصد گذشته حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد.
+                    </p>
+                    <ul>
+                        <li>
+                            <i class="bi bi-check"></i>
+                            <span>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-check"></i>
+                            <span>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-check"></i>
+                            <span>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-get-started align-self-start">شروع کنید</a>
+                </div>
+            </div>
+            <!-- Features Item -->
+
+        </div>
+    </section>
+    <!-- /Features Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>نمونه کارها</h2>
+            <p class="text-center">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+            </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container">
+            <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+                <!-- Start Portfolio Filters -->
+                <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+                    <li data-filter="*" class="filter-active">همه</li>
+                    <li data-filter=".filter-app">اپ</li>
+                    <li data-filter=".filter-product">کارد</li>
+                    <li data-filter=".filter-branding">وب</li>
+                </ul>
+                <!-- End Portfolio Filters -->
+
+                <!-- Portfolio Item-1 -->
+                <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+                        <img src="assets/img/masonry-portfolio/masonry-portfolio-1.jpg" class="img-fluid" alt="">
+                        <div class="portfolio-info">
+                            <h4 class="text-center">آپ 1</h4>
+                            <p class="text-center">لورم ایپسوم متن ساختگی با تولید</p>
+                            <a href="assets/img/masonry-portfolio/masonry-portfolio-1.jpg" title="App 1"
+                               data-gallery="portfolio-gallery-app" class="glightbox preview-link">
+                                <i class="bi bi-zoom-in"></i></a>
+                            <a href="portfolio-details.html" title="More Details" class="details-link">
+                                <i class="bi bi-link-45deg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item-2 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+                        <img src="assets/img/masonry-portfolio/masonry-portfolio-2.jpg" class="img-fluid" alt="">
+                        <div class="portfolio-info">
+                            <h4 class="text-center">محصول 1</h4>
+                            <p class="text-center">لورم ایپسوم متن ساختگی با تولید</p>
+                            <a href="assets/img/masonry-portfolio/masonry-portfolio-2.jpg" title="Product 1"
+                               data-gallery="portfolio-gallery-product" class="glightbox preview-link">
+                                <i class="bi bi-zoom-in"></i>
+                            </a>
+                            <a href="portfolio-details.html" title="More Details" class="details-link">
+                                <i class="bi bi-link-45deg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item-3 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+                        <img src="assets/img/masonry-portfolio/masonry-portfolio-3.jpg" class="img-fluid" alt="">
+                        <div class="portfolio-info">
+                            <h4 class="text-center">برندینگ 1</h4>
+                            <p class="text-center">لورم ایپسوم متن ساختگی با تولید</p>
+                            <a href="assets/img/masonry-portfolio/masonry-portfolio-3.jpg" title="Branding 1"
+                               data-gallery="portfolio-gallery-branding" class="glightbox preview-link">
+                                <i class="bi bi-zoom-in"></i>
+                            </a>
+                            <a href="portfolio-details.html" title="More Details" class="details-link">
+                                <i class="bi bi-link-45deg"></i>
+                            </a>
+                        </div>
+                    </div>
+                    >
+
+                    <!-- Portfolio Item-4 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+                        <img src="assets/img/masonry-portfolio/masonry-portfolio-4.jpg" class="img-fluid" alt="">
+                        <div class="portfolio-info">
+                            <h4 class="text-center">آپ 2</h4>
+                            <p class="text-center">لورم ایپسوم متن ساختگی با تولید</p>
+                            <a href="assets/img/masonry-portfolio/masonry-portfolio-4.jpg" title="App 2"
+                               data-gallery="portfolio-gallery-app" class="glightbox preview-link">
+                                <i class="bi bi-zoom-in"></i>
+                            </a>
+                            <a href="portfolio-details.html" title="More Details" class="details-link">
+                                <i class="bi bi-link-45deg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item-5 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+                        <img src="assets/img/masonry-portfolio/masonry-portfolio-5.jpg" class="img-fluid" alt="">
+                        <div class="portfolio-info">
+                            <h4 class="text-center">محصول 2</h4>
+                            <p class="text-center">لورم ایپسوم متن ساختگی با تولید</p>
+                            <a href="assets/img/masonry-portfolio/masonry-portfolio-5.jpg" title="Product 2"
+                               data-gallery="portfolio-gallery-product" class="glightbox preview-link">
+                                <i class="bi bi-zoom-in"></i>
+                            </a>
+                            <a href="portfolio-details.html" title="More Details" class="details-link">
+                                <i class="bi bi-link-45deg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item-6 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+                        <img src="assets/img/masonry-portfolio/masonry-portfolio-6.jpg" class="img-fluid" alt="">
+                        <div class="portfolio-info">
+                            <h4 class="text-center">برندینگ 2</h4>
+                            <p class="text-center">لورم ایپسوم متن ساختگی با تولید</p>
+                            <a href="assets/img/masonry-portfolio/masonry-portfolio-6.jpg" title="Branding 2"
+                               data-gallery="portfolio-gallery-branding" class="glightbox preview-link">
+                                <i class="bi bi-zoom-in"></i>
+                            </a>
+                            <a href="portfolio-details.html" title="More Details" class="details-link">
+                                <i class="bi bi-link-45deg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item-7 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+                        <img src="assets/img/masonry-portfolio/masonry-portfolio-7.jpg" class="img-fluid" alt="">
+                        <div class="portfolio-info">
+                            <h4 class="text-center">آپ 3</h4>
+                            <p class="text-center">لورم ایپسوم متن ساختگی با تولید</p>
+                            <a href="assets/img/masonry-portfolio/masonry-portfolio-7.jpg" title="App 3"
+                               data-gallery="portfolio-gallery-app" class="glightbox preview-link">
+                                <i class="bi bi-zoom-in"></i>
+                            </a>
+                            <a href="portfolio-details.html" title="More Details" class="details-link">
+                                <i class="bi bi-link-45deg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item-8 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+                        <img src="assets/img/masonry-portfolio/masonry-portfolio-8.jpg" class="img-fluid" alt="">
+                        <div class="portfolio-info">
+                            <h4 class="text-center">محصولات 3</h4>
+                            <p class="text-center">لورم ایپسوم متن ساختگی با تولید</p>
+                            <a href="assets/img/masonry-portfolio/masonry-portfolio-8.jpg" title="Product 3"
+                               data-gallery="portfolio-gallery-product" class="glightbox preview-link">
+                                <i class="bi bi-zoom-in"></i>
+                            </a>
+                            <a href="portfolio-details.html" title="More Details" class="details-link">
+                                <i class="bi bi-link-45deg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item-9 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+                        <img src="assets/img/masonry-portfolio/masonry-portfolio-9.jpg" class="img-fluid" alt="">
+                        <div class="portfolio-info">
+                            <h4 class="text-center">برندینگ 3</h4>
+                            <p class="text-center">لورم ایپسوم متن ساختگی با تولید</p>
+                            <a href="assets/img/masonry-portfolio/masonry-portfolio-9.jpg" title="Branding 2"
+                               data-gallery="portfolio-gallery-branding" class="glightbox preview-link">
+                                <i class="bi bi-zoom-in"></i>
+                            </a>
+                            <a href="portfolio-details.html" title="More Details" class="details-link">
+                                <i class="bi bi-link-45deg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- End Portfolio Container -->
+            </div>
+
+        </div>
+    </section>
+    <!-- /Portfolio Section -->
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>تعرفه ها</h2>
+            <p class="text-center">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+            </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container" data-aos="zoom-in" data-aos-delay="100">
+            <div class="row g-4">
+
+                <!-- pricing-item-1 -->
+                <div class="col-lg-4">
+                    <div class="pricing-item">
+                        <h3>پلن رایگان</h3>
+                        <div class="icon">
+                            <i class="bi bi-box"></i>
+                        </div>
+                        <h4>0<sup>تومان</sup><span> / ماهانه</span></h4>
+                        <ul>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی با تولید</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی با تولید</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی</span></li>
+                        </ul>
+                        <div class="text-center"><a href="#" class="buy-btn">الان خرید کنید</a></div>
+                    </div>
+                </div>
+
+                <!-- pricing-item-2 -->
+                <div class="col-lg-4">
+                    <div class="pricing-item featured">
+                        <h3>پلن نقره ای</h3>
+                        <div class="icon">
+                            <i class="bi bi-rocket"></i>
+                        </div>
+
+                        <h4>290<sup>تومان</sup><span> / ماهانه</span></h4>
+                        <ul>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی با تولید</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی با تولید</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی</span></li>
+                        </ul>
+                        <div class="text-center"><a href="#" class="buy-btn">الان خرید کنید</a></div>
+                    </div>
+                </div>
+
+                <!-- pricing-item-3 -->
+                <div class="col-lg-4">
+                    <div class="pricing-item">
+                        <h3>پلن طلایی</h3>
+                        <div class="icon">
+                            <i class="bi bi-send"></i>
+                        </div>
+                        <h4>490<sup>تومان</sup><span> /ماهانه</span></h4>
+                        <ul>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی با تولید</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی با تولید</span></li>
+                            <li><i class="bi bi-check"></i> <span>لورم ایپسوم متن ساختگی</span></li>
+                        </ul>
+                        <div class="text-center"><a href="#" class="buy-btn">الان خرید کنید</a></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- /Pricing Section -->
+
+    <!-- Faq Section -->
+    <section id="faq" class="faq section">
+        <div class="container">
+            <div class="row gy-4">
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="content px-xl-5">
+                        <h3>سؤالات متداول</h3>
+                        <p>
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                            است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی
+                            تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-container">
+
+                        <!-- faq-item-1 -->
+                        <div class="faq-item faq-active">
+                            <h3>
+                                <span class="num">1.</span>
+                                <span>لورم ایپسوم متن ساختگی با تولید؟</span>
+                            </h3>
+                            <div class="faq-content">
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان
+                                    گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                                </p>
+                            </div>
+                            <i class="faq-toggle bi bi-chevron-left"></i>
+                        </div>
+
+                        <!-- faq-item-2 -->
+                        <div class="faq-item">
+                            <h3>
+                                <span class="num">2.</span>
+                                <span>لورم ایپسوم متن ساختگی با تولید؟</span>
+                            </h3>
+                            <div class="faq-content">
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان
+                                    گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                                </p>
+                            </div>
+                            <i class="faq-toggle bi bi-chevron-left"></i>
+                        </div>
+
+                        <!-- faq-item-3 -->
+                        <div class="faq-item">
+                            <h3>
+                                <span class="num">3.</span>
+                                <span>لورم ایپسوم متن ساختگی با تولید؟</span>
+                            </h3>
+                            <i class="faq-toggle bi bi-chevron-left"></i>
+                            <div class="faq-content">
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان
+                                    گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <!-- faq-item-4 -->
+                        <div class="faq-item">
+                            <h3>
+                                <span class="num">4.</span>
+                                <span>لورم ایپسوم متن ساختگی با تولید؟</span>
+                            </h3>
+                            <div class="faq-content">
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان
+                                    گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                                </p>
+                            </div>
+                            <i class="faq-toggle bi bi-chevron-left"></i>
+                        </div>
+
+                        <!-- faq-item-5 -->
+                        <div class="faq-item">
+                            <h3>
+                                <span class="num">5.</span>
+                                <span>لورم ایپسوم متن ساختگی با تولید؟</span>
+                            </h3>
+                            <div class="faq-content">
+                                <p>
+                                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان
+                                    گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                                </p>
+                            </div>
+                            <i class="faq-toggle bi bi-chevron-left"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /Faq Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section light-background">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>تیم</h2>
+            <p class="text-center">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+            </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container">
+            <div class="row gy-5">
+
+                <!-- team member-1 -->
+                <div class="col-lg-4 col-md-6 member" data-aos="fade-up" data-aos-delay="100">
+                    <div class="member-img">
+                        <img src="assets/img/team/team-1.jpg" class="img-fluid" alt="">
+                        <div class="social">
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info text-center">
+                        <h4>میلاد</h4>
+                        <span>مدیر</span>
+                        <p>
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                            است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- team member-2 -->
+                <div class="col-lg-4 col-md-6 member" data-aos="fade-up" data-aos-delay="200">
+                    <div class="member-img">
+                        <img src="assets/img/team/team-2.jpg" class="img-fluid" alt="">
+                        <div class="social">
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info text-center">
+                        <h4>سارا</h4>
+                        <span>مدیر محصول</span>
+                        <p>
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                            است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- team member-3 -->
+                <div class="col-lg-4 col-md-6 member" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member-img">
+                        <img src="assets/img/team/team-3.jpg" class="img-fluid" alt="">
+                        <div class="social">
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info text-center">
+                        <h4>علیرضا</h4>
+                        <span>CTO</span>
+                        <p>
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                            است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- team member-4 -->
+                <div class="col-lg-4 col-md-6 member" data-aos="fade-up" data-aos-delay="400">
+                    <div class="member-img">
+                        <img src="assets/img/team/team-4.jpg" class="img-fluid" alt="">
+                        <div class="social">
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info text-center">
+                        <h4>سپیده</h4>
+                        <span>توسعه دهنده</span>
+                        <p>
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                            است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- team member-5 -->
+                <div class="col-lg-4 col-md-6 member" data-aos="fade-up" data-aos-delay="500">
+                    <div class="member-img">
+                        <img src="assets/img/team/team-5.jpg" class="img-fluid" alt="">
+                        <div class="social">
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info text-center">
+                        <h4>مجید</h4>
+                        <span>بازاریاب</span>
+                        <p>
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                            است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- team member-6 -->
+                <div class="col-lg-4 col-md-6 member" data-aos="fade-up" data-aos-delay="600">
+                    <div class="member-img">
+                        <img src="assets/img/team/team-6.jpg" class="img-fluid" alt="">
+                        <div class="social">
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info text-center">
+                        <h4>هانیه</h4>
+                        <span>طراح</span>
+                        <p>
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک
+                            است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- /Team Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+        <img src="assets/img/cta-bg.jpg" alt="">
+
+        <div class="container">
+            <div class="row justify-content-center" data-aos="zoom-in" data-aos-delay="100">
+                <div class="col-xl-10">
+                    <div class="text-center">
+                        <h3>فراخوانی برای اقدام</h3>
+                        <p class="text-center">
+                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+                        </p>
+                        <a class="cta-btn" href="#">فراخوانی برای اقدام</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- /Call To Action Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section light-background">
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-5 info" data-aos="fade-up" data-aos-delay="100">
+                    <h3>نظرات</h3>
+                    <p>
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                        چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی
+                        مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+                    </p>
+                </div>
+
+                <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+
+                    <div class="swiper init-swiper">
+                        <script type="application/json" class="swiper-config">
+                            {
+                                "loop": true,
+                                "speed": 600,
+                                "autoplay": {
+                                    "delay": 5000
+                                },
+                                "slidesPerView": "auto",
+                                "pagination": {
+                                    "el": ".swiper-pagination",
+                                    "type": "bullets",
+                                    "clickable": true
+                                }
+                            }
+                        </script>
+
+                        <div class="swiper-wrapper">
+                            <!-- testimonial item-1 -->
+                            <div class="swiper-slide">
+                                <div class="testimonial-item">
+                                    <div class="d-flex">
+                                        <img src="assets/img/testimonials/testimonials-1.jpg"
+                                             class="testimonial-img flex-shrink-0" alt="">
+                                        <div>
+                                            <h3>سعید</h3>
+                                            <h4>Ceo &amp; Founder</h4>
+                                            <div class="stars">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p>
+                                        <i class="bi bi-quote quote-icon-left"></i>
+                                        <span>
+                                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                                            چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است،
+                                            و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+                                        </span>
+                                        <i class="bi bi-quote quote-icon-right"></i>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- testimonial item-2 -->
+                            <div class="swiper-slide">
+                                <div class="testimonial-item">
+                                    <div class="d-flex">
+                                        <img src="assets/img/testimonials/testimonials-2.jpg"
+                                             class="testimonial-img flex-shrink-0" alt="">
+                                        <div>
+                                            <h3>سارا</h3>
+                                            <h4>طراح</h4>
+                                            <div class="stars">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p>
+                                        <i class="bi bi-quote quote-icon-left"></i>
+                                        <span>
+                                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                                            چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است،
+                                            و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+                                        </span>
+                                        <i class="bi bi-quote quote-icon-right"></i>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- testimonial item-3 -->
+                            <div class="swiper-slide">
+                                <div class="testimonial-item">
+                                    <div class="d-flex">
+                                        <img src="assets/img/testimonials/testimonials-3.jpg"
+                                             class="testimonial-img flex-shrink-0" alt="">
+                                        <div>
+                                            <h3>الهام</h3>
+                                            <h4>مالک فروشگاه</h4>
+                                            <div class="stars">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p>
+                                        <i class="bi bi-quote quote-icon-left"></i>
+                                        <span>
+                                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                                            چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است،
+                                            و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+                                        </span>
+                                        <i class="bi bi-quote quote-icon-right"></i>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- testimonial item-4 -->
+                            <div class="swiper-slide">
+                                <div class="testimonial-item">
+                                    <div class="d-flex">
+                                        <img src="assets/img/testimonials/testimonials-4.jpg"
+                                             class="testimonial-img flex-shrink-0" alt="">
+                                        <div>
+                                            <h3>حسین</h3>
+                                            <h4>فریلنسر</h4>
+                                            <div class="stars">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p>
+                                        <i class="bi bi-quote quote-icon-left"></i>
+                                        <span>
+                                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                                            چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است،
+                                            و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+                                        </span>
+                                        <i class="bi bi-quote quote-icon-right"></i>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- testimonial item-5 -->
+                            <div class="swiper-slide">
+                                <div class="testimonial-item">
+                                    <div class="d-flex">
+                                        <img src="assets/img/testimonials/testimonials-5.jpg"
+                                             class="testimonial-img flex-shrink-0" alt="">
+                                        <div>
+                                            <h3>سپیده</h3>
+                                            <h4></h4>
+                                            <div class="stars">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p>
+                                        <i class="bi bi-quote quote-icon-left"></i>
+                                        <span>
+                                            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                                            چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است،
+                                            و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+                                        </span>
+                                        <i class="bi bi-quote quote-icon-right"></i>
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /Testimonials Section -->
+
+    <!-- Recent Posts Section -->
+    <section id="recent-posts" class="recent-posts section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>آخرین مطالب وبلاگ</h2>
+            <p class="text-center">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+            </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- post list item-1 -->
+                <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <article>
+                        <div class="post-img">
+                            <img src="assets/img/blog/blog-1.jpg" alt="" class="img-fluid">
+                        </div>
+
+                        <p class="post-category">سیاست</p>
+
+                        <h2 class="title">
+                            <a href="blog-details.html">لورم ایپسوم متن ساختگی با تولید</a>
+                        </h2>
+
+                        <div class="d-flex align-items-center">
+                            <img src="assets/img/blog/blog-author.jpg" alt=""
+                                 class="img-fluid post-author-img flex-shrink-0">
+                            <div class="post-meta">
+                                <p class="post-author">مریم</p>
+                                <p class="post-date">
+                                    <time datetime="2022-01-01">2 دی 1404</time>
+                                </p>
+                            </div>
+                        </div>
+
+                    </article>
+                </div>
+
+                <!-- post list item-2 -->
+                <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <article>
+                        <div class="post-img">
+                            <img src="assets/img/blog/blog-2.jpg" alt="" class="img-fluid">
+                        </div>
+
+                        <p class="post-category">ورزشی</p>
+
+                        <h2 class="title">
+                            <a href="blog-details.html">لورم ایپسوم متن ساختگی با تولید</a>
+                        </h2>
+
+                        <div class="d-flex align-items-center">
+                            <img src="assets/img/blog/blog-author-2.jpg" alt=""
+                                 class="img-fluid post-author-img flex-shrink-0">
+                            <div class="post-meta">
+                                <p class="post-author">ساناز</p>
+                                <p class="post-date">
+                                    <time datetime="2022-01-01">4 دی 1404</time>
+                                </p>
+                            </div>
+                        </div>
+
+                    </article>
+                </div>
+
+                <!-- post list item-3 -->
+                <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <article>
+                        <div class="post-img">
+                            <img src="assets/img/blog/blog-3.jpg" alt="" class="img-fluid">
+                        </div>
+
+                        <p class="post-category">اقتصادی</p>
+
+                        <h2 class="title">
+                            <a href="blog-details.html">لورم ایپسوم متن ساختگی با تولید</a>
+                        </h2>
+
+                        <div class="d-flex align-items-center">
+                            <img src="assets/img/blog/blog-author-3.jpg" alt=""
+                                 class="img-fluid post-author-img flex-shrink-0">
+                            <div class="post-meta">
+                                <p class="post-author">علیرضا</p>
+                                <p class="post-date">
+                                    <time datetime="2022-01-01">3 دی 1404</time>
+                                </p>
+                            </div>
+                        </div>
+
+                    </article>
+                </div>
+
+            </div>
+            <!-- End recent posts list -->
+
+        </div>
+    </section>
+    <!-- /Recent Posts Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+            <h2>تماس با ما</h2>
+            <p class="text-center">
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.
+            </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+            <div class="row gy-4">
+                <div class="col-lg-6">
+                    <div class="row gy-4">
+
+                        <!-- Info Item-1 -->
+                        <div class="col-md-6">
+                            <div class="info-item" data-aos="fade" data-aos-delay="200">
+                                <i class="bi bi-geo-alt"></i>
+                                <h3>آدرس</h3>
+                                <p>لورم ایپسوم متن</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="info-item" data-aos="fade" data-aos-delay="300">
+                                <i class="bi bi-telephone"></i>
+                                <h3>تماس با ما</h3>
+                                <p>۰۹۳۶۴۵۸۴۸۰۲</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="info-item" data-aos="fade" data-aos-delay="400">
+                                <i class="bi bi-envelope"></i>
+                                <h3>ایمیل </h3>
+                                <p>ali.mostafavi7280@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <!-- Info Item-2 -->
+                        <div class="col-md-6">
+                            <div class="info-item" data-aos="fade" data-aos-delay="500">
+                                <i class="bi bi-clock"></i>
+                                <h3>روزهای کاری</h3>
+                                <p>شنبه-چهارشنبه</p>
+                                <p>9 صبح تا 10 شب</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up"
+                          data-aos-delay="200">
+                        <div class="row gy-4">
+
+                            <div class="col-md-6">
+                                <input type="text" name="name" class="form-control" placeholder="نام شما"
+                                       required="">
+                            </div>
+
+                            <div class="col-md-6 ">
+                                <input type="email" class="form-control" name="email" placeholder="ایمیل شما"
+                                       required="">
+                            </div>
+
+                            <div class="col-12">
+                                <input type="text" class="form-control" name="subject" placeholder="موضوع"
+                                       required="">
+                            </div>
+
+                            <div class="col-12">
+                                <textarea class="form-control" name="message" rows="6" placeholder="پیام"
+                                          required="">
+                                </textarea>
+                            </div>
+
+                            <div class="col-12 text-center">
+                                <div class="loading">در حال بارگذاری</div>
+                                <div class="error-message"></div>
+                                <div class="sent-message">از اینکه پیام تان را ارسال کردید متشکریم!.</div>
+
+                                <button type="submit">ارسال پیام</button>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+                <!-- End Contact Form -->
+
+            </div>
+
+        </div>
+    </section>
+    <!-- /Contact Section -->
+</main>
+
+<!-- Footer Section Start -->
+<footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+        <div class="row gy-4">
+            <div class="col-lg-5 col-md-12 footer-about">
+                <a href="index.html" class="logo d-flex align-items-center">
+                    <span class="sitename">Append</span>
+                </a>
+                <p>
+                    لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است،
+                    چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد
+                    نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته
+                    حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد.
+                </p>
+                <div class="social-links d-flex mt-4">
+                    <a href=""><i class="bi bi-twitter-x"></i></a>
+                    <a href=""><i class="bi bi-facebook"></i></a>
+                    <a href=""><i class="bi bi-instagram"></i></a>
+                    <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-6 footer-links">
+                <h4>لینک های مفید</h4>
+                <ul>
+                    <li><a href="#">خانه</a></li>
+                    <li><a href="#">درباره ما</a></li>
+                    <li><a href="#">خدمات</a></li>
+                    <li><a href="#">شرایط خدمات</a></li>
+                    <li><a href="#">سیاست حفظ حریم خصوصی</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-6 footer-links">
+                <h4>خدمات ما</h4>
+                <ul>
+                    <li><a href="#">طراح وب</a></li>
+                    <li><a href="#">توسعه دهنده وب</a></li>
+                    <li><a href="#">مدیریت محصولات</a></li>
+                    <li><a href="#">بازاریاب</a></li>
+                    <li><a href="#">طراح گرافیک</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+                <h4 class="">تماس با ما</h4>
+                <p>لورم ایپسوم متن ساختگی</p>
+                <p class="mt-4"><strong>تلفن:</strong> <span>۰۹۳۶۴۵۸۴۸۰۲</span></p>
+                <p><strong>ایمل:</strong> <span>ali.mostafavi7280@gmail.com</span></p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container copyright mt-4">
+        <p class="text-center">
+             <span>© تمامی حقوق سایت Append محفوظ است.</span>
+<!--            <strong class="sitename">Append</strong>-->
+
+        </p>
+        <div class="credits text-center">
+           راست چین شده توسط
+            <a href="https://hegmata-web.ir/">هگمتا وب</a>
+        </div>
+    </div>
+
+</footer>
+<!-- Footer Section End -->
+
+<!-- Scroll Top -->
+<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+</a>
+
+<!-- Preloader -->
+<div id="preloader"></div>
+
+<!-- Vendor JS Files -->
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+<script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+<!-- Main JS File -->
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
